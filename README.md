@@ -1,15 +1,15 @@
 # Hi There! This is Wayne Chu 👋
 ## 👨🏻‍💻 &nbsp;Who am I?
-<table>
+<!-- <table>
 <tr>
-<td>
+<td> -->
 
 - 🎓 &nbsp;Stanford University MSEE Student
 - 🤖 &nbsp;Robotics & Computer Vision
 - 📷 &nbsp;Photography & Avgeek
 - 👓 &nbsp;Check more on my [LinkedIn](https://www.linkedin.com/in/waynechu1109/)...
 
-</td>
+<!-- </td> -->
 
 <!-- <td> -->
 
@@ -19,8 +19,8 @@
 
 <!-- </td> -->
 
-</tr>
-</table>
+<!-- </tr>
+</table> -->
 
 ## 🚀 &nbsp;Featured Projects
 
