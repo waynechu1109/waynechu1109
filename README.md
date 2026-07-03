@@ -1,40 +1,53 @@
-# Hi There! This is Wayne Chu 👋
+# Hi there! I'm Wayne Chu 👋
+
+**Robotics & Computer Vision · M.S. in Electrical Engineering @ Stanford University**
+
+I build robot learning and perception systems that work in the real world — sim-to-real, 3D reconstruction, and real-time vision deployed on robots and vehicles.
+
 ## 👨🏻‍💻 &nbsp;Who am I?
-<!-- <table>
-<tr>
-<td> -->
 
-- 🎓 &nbsp;Stanford University MSEE Student
-- 🤖 &nbsp;Robotics & Computer Vision
-- 📷 &nbsp;Photography & Avgeek
-- 👓 &nbsp;Check more on my [LinkedIn](https://www.linkedin.com/in/waynechu1109/)...
+- 🦾 &nbsp;AI Robotics Research Intern @ [Nimble](https://www.nimble.ai/)
+- 🤖 &nbsp;Graduate Researcher @ [Stanford Vision and Learning Lab (SVL)](https://svl.stanford.edu/)
+- 🎓 &nbsp;M.S. in Electrical Engineering @ Stanford University (Robotics / Computer Vision)
+- 📷 &nbsp;Aviation photographer & avgeek
+- 🌐 &nbsp;More about me → [Portfolio](https://waynechu1109.github.io) · [LinkedIn](https://www.linkedin.com/in/waynechu1109/)
 
-<!-- </td> -->
+## 🚀 &nbsp;Featured Research & Projects
 
-<!-- <td> -->
+### SimFoundry: Modular & Automated Scene Generation for Policy Learning and Evaluation
 
-<!-- <a href="https://github.com/waynechu1109/">
-  <img width="600" src="https://github-readme-stats.vercel.app/api/top-langs/?username=waynechu1109&theme=buefy&layout=compact"/>
-</a> -->
+[![arXiv](https://img.shields.io/badge/arXiv-2606.28276-b31b1b?style=flat-square)](https://arxiv.org/abs/2606.28276)
+[![Project Page](https://img.shields.io/badge/Project-Page-1f6feb?style=flat-square)](https://research.nvidia.com/labs/gear/simfoundry/)
 
-<!-- </td> -->
+A collaboration between the **Stanford Vision and Learning Lab** and **NVIDIA GEAR**.
+SimFoundry builds digital replicas of real-world scenes from video and automatically generates diverse *digital cousins* to train and evaluate robot manipulation policies — improving real-world success rates by **17–40%** on average.
+`Python` `PyTorch` `Sim-to-Real` `Robot Learning` `Manipulation`
 
-<!-- </tr>
-</table> -->
-
-## 🚀 &nbsp;Featured Projects
-
-### [FINS: Fast Image-to-Neural Surface](https://github.com/waynechu1109/FINS)
+### [FINS: Fast Image-to-Neural Surface](https://github.com/waynechu1109/FINS) (ICRA 2026)
 
 [![arXiv](https://img.shields.io/badge/arXiv-2509.20681-b31b1b?style=flat-square)](https://arxiv.org/abs/2509.20681)
 [![Project Page](https://img.shields.io/badge/Project-Page-1f6feb?style=flat-square)](https://waynechu1109.github.io/fins.github.io/)
-<!-- [![Repo](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github)](https://github.com/waynechu1109/FINS) -->
 
-An ICRA 2026 accepted research project on efficient single-image neural surface reconstruction.  
-Developed a fast pipeline for constructing signed distance fields (SDFs) from a single RGB image, enabling geometry modeling for robotics perception and motion generation.  
-`Python` `PyTorch` `Computer Vision` `Robotics` `3D Reconstruction`
+Efficient single-image neural surface reconstruction: reconstructs high-fidelity signed distance fields (SDFs) from a single RGB image in **~10 seconds** — an order of magnitude faster than prior methods — and validated through robotic surface-following experiments.
+`Python` `PyTorch` `Computer Vision` `3D Reconstruction` `Robotics`
+
+## 🛠️ &nbsp;Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![ROS](https://img.shields.io/badge/ROS2-22314E?style=flat-square&logo=ros&logoColor=white)
+![NVIDIA](https://img.shields.io/badge/CUDA%20%2F%20TensorRT-76B900?style=flat-square&logo=nvidia&logoColor=white)
+![ONNX](https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+**Focus areas:** Robot Learning · Sim-to-Real · 3D Reconstruction · Real-time Perception · Manipulation
 
 ## 📬 &nbsp;Connect With Me
+
 <p align="left">
   <a href="mailto:waynechu@stanford.edu">
     <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
@@ -45,14 +58,11 @@ Developed a fast pipeline for constructing signed distance fields (SDFs) from a 
   <a href="https://www.linkedin.com/in/waynechu1109/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <!-- <a href="https://github.com/waynechu1109">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-  </a> -->
 </p>
 
 ## ✈️ &nbsp;Beyond Engineering
 
-Outside of robotics and vision, I also do aviation photography.
+Outside of robotics and vision, I do aviation photography — chasing aircraft at airports around the world.
 
 <p align="left">
   <a href="https://www.instagram.com/waynechu_aviation/">
@@ -63,5 +73,6 @@ Outside of robotics and vision, I also do aviation photography.
   </a>
 </p>
 
-## 🧠 &nbsp;A Bit About Me  
-I believe tech should be **playful**, **open**, and maybe a bit **unexpected**. When I’m not coding, I’m probably taking photos of aircrafts. 
+## 🧠 &nbsp;A Bit About Me
+
+I believe tech should be **playful**, **open**, and maybe a bit **unexpected**. When I'm not coding, I'm probably out taking photos of aircraft. ✈️
